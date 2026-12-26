@@ -1,6 +1,16 @@
 # BashQuest
 
-Jeu de révision Unix/Bash dans le terminal : tu tapes de **vraies commandes**, le jeu vérifie le résultat.
+Un jeu dans le terminal pour apprendre et réviser Unix et Bash. Tu tapes de **vraies commandes**, et le jeu vérifie le résultat.
+
+![Une mission de BashQuest dans un terminal](docs/apercu.jpg)
+
+158 missions, 16 niveaux, des cours, des indices et des examens chronométrés. Il suffit d'avoir Python 3.
+
+## Comment ça marche
+
+![Ta commande s'exécute dans un bac à sable, puis le jeu contrôle le résultat](docs/schema.jpg)
+
+Le jeu ne compare pas ta commande avec un corrigé. Il l'exécute dans un dossier à part, puis regarde ce qu'elle a produit : l'état des fichiers, la sortie ou le comportement du script. Toutes les solutions qui marchent sont donc acceptées.
 
 > [!CAUTION]
 > **Le bac à sable n'est pas une protection.** Les commandes que tu tapes s'exécutent vraiment, avec tes droits, comme dans un terminal normal.
